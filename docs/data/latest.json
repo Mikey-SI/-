@@ -1,5 +1,5 @@
 {
-  "timestamp": "2026-11-28T19:14:20.265043",
+  "timestamp": "2026-11-29T06:11:06.808167",
   "stocks": {
     "小米集团": {
       "ticker": "1810.HK",
@@ -72,19 +72,19 @@
     "Bitcoin": {
       "ticker": "BTC-USD",
       "name": "Bitcoin USD",
-      "price": 59247.04,
-      "change": -619.33,
-      "change_pct": -1.03,
-      "volume": 13726131200,
-      "high": 60164.19,
-      "low": 58906.45,
-      "open": 59866.07,
+      "price": 59455.75,
+      "change": -410.62,
+      "change_pct": -0.69,
+      "volume": 12419954688,
+      "high": 59547.85,
+      "low": 59113.0,
+      "open": 59322.45,
       "prev_close": 59866.37,
-      "market_cap": 1192097742848,
+      "market_cap": 1196815548416,
       "pe_ratio": "N/A",
       "52w_high": 97860.6,
       "52w_low": 55149.566,
-      "date": "2026-11-28"
+      "date": "2026-11-29"
     }
   },
   "indices": {
@@ -178,10 +178,34 @@
     "xiaomi": [],
     "macro": [
       {
+        "title": "AI data center boom strains construction labor across the U.S.",
+        "source": "CNBC Top",
+        "published": "2026-11-28 14:00",
+        "link": "https://www.cnbc.com/2026/11/28/ai-data-center-construction-worker-shortage-texas.html"
+      },
+      {
         "title": "Inflation has shoppers hunting for value. That bodes well for Black Friday",
         "source": "CNBC Top",
         "published": "2026-11-27 22:00",
         "link": "https://www.cnbc.com/2026/11/27/black-friday-2026-inflation-value-deals.html"
+      },
+      {
+        "title": "United Fidelity Bank seized in biggest U.S. bank failure since 2024",
+        "source": "CNBC Top",
+        "published": "2026-11-28 22:28",
+        "link": "https://www.cnbc.com/2026/11/28/united-fidelity-bank-seized-in-biggest-us-bank-failure-since-2024.html"
+      },
+      {
+        "title": "Iran used Elon Musk's Starlink in attacks on U.S. forces, Washington Post reports",
+        "source": "CNBC Top",
+        "published": "2026-11-28 23:25",
+        "link": "https://www.cnbc.com/2026/11/28/elon-musk-starlink-us-iran-war.html"
+      },
+      {
+        "title": "U.S. denies Iran claims over USS Abraham Lincoln strike and Hormuz tolls",
+        "source": "CNBC Top",
+        "published": "2026-11-28 14:06",
+        "link": "https://www.cnbc.com/2026/11/28/centcom-iran-abraham-lincoln-hormuz-tanker-claims.html"
       },
       {
         "title": "AI shopping agents are having a moment, but Amazon and a growing number of sites threaten to stunt their growth",
@@ -190,28 +214,10 @@
         "link": "https://www.cnbc.com/2026/11/27/ai-shopping-agents-retailer-blocks.html"
       },
       {
-        "title": "AI data center boom strains construction labor across the U.S.",
-        "source": "CNBC Top",
-        "published": "2026-11-28 14:00",
-        "link": "https://www.cnbc.com/2026/11/28/ai-data-center-construction-worker-shortage-texas.html"
-      },
-      {
         "title": "Billions on the line for Berkshire utility as Oregon's high court reviews wildfire claims",
         "source": "CNBC Top",
         "published": "2026-11-28 13:46",
         "link": "https://www.cnbc.com/2026/11/28/berkshire-utility-wildfire-claims.html"
-      },
-      {
-        "title": "Trump demands probe into 'record setting error' after third-quarter GDP data gets massive revision higher",
-        "source": "CNBC Top",
-        "published": "2026-11-27 15:52",
-        "link": "https://www.cnbc.com/2026/11/26/trump-gdp-revision-investigation.html"
-      },
-      {
-        "title": "Saudi Arabia shifts Vision 2030 spending amid economic and security pressure",
-        "source": "CNBC Top",
-        "published": "2026-11-28 06:00",
-        "link": "https://www.cnbc.com/2026/11/28/saudi-arabia-vision-2030-spending.html"
       },
       {
         "title": "Jensen Huang's return did little to ease AI jitters. We used the weakness to buy",
@@ -230,12 +236,6 @@
         "source": "CNBC Tech",
         "published": "2026-11-27 11:55",
         "link": "https://www.cnbc.com/2026/11/27/tech-rally-lifts-stock-futures-to-wrap-up-a-volatile-week-of-trading.html"
-      },
-      {
-        "title": "Chinese chip stocks notch biggest ever one-day gains as Beijing signals broader market support",
-        "source": "CNBC Tech",
-        "published": "2026-11-27 10:13",
-        "link": "https://www.cnbc.com/2026/11/27/china-chip-stocks-beijing-market-support.html"
       }
     ],
     "qqq_intel": [
@@ -252,6 +252,12 @@
         "source": "CNBC Top",
         "published": "2026-11-28 13:56",
         "link": "https://www.cnbc.com/2026/11/28/jefferies-says-this-dip-is-a-rare-tech-buying-opportunity-5-stocks-to-pick-up-now-.html"
+      },
+      {
+        "title": "Forget fintechs: it’s Victorian building societies driving UK competition",
+        "source": "FT Markets",
+        "published": "2026-11-29 05:00",
+        "link": "https://www.ft.com/content/0c8b61ec-8b46-44b9-a521-ba34783f11b3?syn-25a6b1a6=1"
       }
     ],
     "market": [
@@ -260,18 +266,6 @@
         "source": "CNBC Top",
         "published": "2026-11-27 13:21",
         "link": "https://www.cnbc.com/2026/11/27/the-sp-500-is-in-a-correction-bear-markets-and-recessions-dont-always-follow.html"
-      },
-      {
-        "title": "Supreme Court will decide whether assault weapons bans violate the Second Amendment",
-        "source": "CNBC Top",
-        "published": "2026-11-28 16:25",
-        "link": "https://www.cnbc.com/2026/11/28/supreme-court-to-decide-if-assault-weapons-bans-violate-2nd-amendment.html"
-      },
-      {
-        "title": "This week’s bounce following a rapid correction may not hold, history shows",
-        "source": "CNBC Top",
-        "published": "2026-11-27 15:18",
-        "link": "https://www.cnbc.com/2026/11/27/this-weeks-bounce-following-a-rapid-correction-may-not-hold-history-shows.html"
       },
       {
         "title": "How to get more UK money into UK equity markets",
@@ -292,12 +286,6 @@
         "link": "https://www.ft.com/content/839c7d2c-adad-4e70-9abd-3cd5bdf5e09e?syn-25a6b1a6=1"
       },
       {
-        "title": "Indonesia arrests three over alleged ‘deep fried’ market manipulation",
-        "source": "FT Markets",
-        "published": "2026-11-27 10:54",
-        "link": "https://www.ft.com/content/50626b00-6d7b-47ac-b1f2-4b150ff9417e?syn-25a6b1a6=1"
-      },
-      {
         "title": "Chinese Investors With Few Options Turn to Dividends",
         "source": "WSJ Markets",
         "published": "2025-01-27 10:30",
@@ -314,17 +302,17 @@
   "sentiment": {
     "qqq_intel": {
       "overall_sentiment": "unknown",
-      "raw_analysis": "AI Analysis Error: Error code: 401 - Authentication Fails, Your api key: ****d5d9 is invalid (request_id: e842e9ab-16ff-4155-893f-8c14f9f42a4c)"
+      "raw_analysis": "AI Analysis Error: Error code: 401 - Authentication Fails, Your api key: ****d5d9 is invalid (request_id: 49399498-9128-48e3-8cf7-111c460a857f)"
     },
     "macro": {
       "overall_sentiment": "unknown",
-      "raw_analysis": "AI Analysis Error: Error code: 401 - Authentication Fails, Your api key: ****d5d9 is invalid (request_id: 71c2a91d-b1c9-48dc-99c0-f5076376d251)"
+      "raw_analysis": "AI Analysis Error: Error code: 401 - Authentication Fails, Your api key: ****d5d9 is invalid (request_id: ecd74699-045c-43bb-9ff4-833903669055)"
     }
   },
   "keywords": {
-    "raw": "AI Analysis Error: Error code: 401 - Authentication Fails, Your api key: ****d5d9 is invalid (request_id: 89a0ebcc-31c9-484c-a98e-67098f4a8209)"
+    "raw": "AI Analysis Error: Error code: 401 - Authentication Fails, Your api key: ****d5d9 is invalid (request_id: 7e324d32-77b5-4aba-868f-31a7d739c5f5)"
   },
-  "briefing": "AI Analysis Error: Error code: 401 - Authentication Fails, Your api key: ****d5d9 is invalid (request_id: ab7dc7b9-d9ae-4aa9-81d9-20cf53147c88)",
+  "briefing": "AI Analysis Error: Error code: 401 - Authentication Fails, Your api key: ****d5d9 is invalid (request_id: c21be30c-00f5-45d4-bff1-158b3d857d57)",
   "mood": {
     "mood": "happy",
     "emoji": "😊☀️",
