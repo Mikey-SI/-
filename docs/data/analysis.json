@@ -1,5 +1,5 @@
 {
-  "timestamp": "2026-11-30T06:52:19.402234",
+  "timestamp": "2026-12-01T00:32:38.210869",
   "target": "1810.HK",
   "dim1_fundamentals": {
     "data": {
@@ -7,14 +7,14 @@
       "name": "XIAOMI-W",
       "sector": "Technology",
       "industry": "Consumer Electronics",
-      "market_cap": 686241284096,
-      "enterprise_value": 648744599552,
-      "pe_ratio": 19.617647,
-      "forward_pe": 18.71777,
+      "market_cap": 687270068224,
+      "enterprise_value": 621056163840,
+      "pe_ratio": 20.242422,
+      "forward_pe": 18.405966,
       "peg_ratio": 39.12,
-      "pb_ratio": 2.1381085,
-      "ps_ratio": 1.5865253,
-      "ev_ebitda": 29.049,
+      "pb_ratio": 2.1674376,
+      "ps_ratio": 1.5900958,
+      "ev_ebitda": 27.809,
       "revenue": 432219291648,
       "revenue_growth": -0.052,
       "gross_margins": 0.20683001,
@@ -31,65 +31,65 @@
       "52w_low": 21.3,
       "50d_avg": 27.0212,
       "200d_avg": 28.8032,
-      "analyst_target": 33.55378,
+      "analyst_target": 33.548077,
       "recommendation": "buy"
     },
-    "analysis": "AI Analysis Error: Error code: 401 - Authentication Fails, Your api key: ****d5d9 is invalid (request_id: e790e926-3758-4055-b7de-2b49957e1b13)"
+    "analysis": "AI Analysis Error: Error code: 401 - Authentication Fails, Your api key: ****d5d9 is invalid (request_id: 36928617-2b17-4263-af84-7e341d6682dd)"
   },
   "dim2_technicals": {
     "data": {
-      "price": 26.66,
-      "ma5": 26.82,
+      "price": 26.72,
+      "ma5": 26.84,
       "ma20": 28.75,
-      "ma60": 26.98,
+      "ma60": 26.99,
       "ma120": 26.64,
-      "rsi_14": 26.0,
-      "macd": -0.131,
-      "ret_1w": 0.6,
-      "ret_1m": 0.68,
-      "ret_3m": -2.98,
-      "ret_6m": -11.13,
+      "rsi_14": 26.2,
+      "macd": -0.126,
+      "ret_1w": 0.83,
+      "ret_1m": 0.91,
+      "ret_3m": -2.77,
+      "ret_6m": -10.93,
       "high_52w": 42.96,
       "low_52w": 21.42,
-      "pct_from_52w_high": -37.94,
-      "pct_from_52w_low": 24.46,
-      "volume_ratio": 1.21,
+      "pct_from_52w_high": -37.8,
+      "pct_from_52w_low": 24.74,
+      "volume_ratio": 1.59,
       "above_ma20": false,
       "above_ma60": false,
       "trend": "MIXED"
     },
-    "analysis": "AI Analysis Error: Error code: 401 - Authentication Fails, Your api key: ****d5d9 is invalid (request_id: 7654af01-6ef8-4960-a1a5-04efb4e2d62b)"
+    "analysis": "AI Analysis Error: Error code: 401 - Authentication Fails, Your api key: ****d5d9 is invalid (request_id: 7b1b7ef6-c190-4d21-957b-d7fc2aec636f)"
   },
   "dim3_sentiment": {
     "article_count": 0,
     "headlines": [],
-    "analysis": "AI Analysis Error: Error code: 401 - Authentication Fails, Your api key: ****d5d9 is invalid (request_id: 6a2773b1-2482-41dc-b508-653def338bba)"
+    "analysis": "AI Analysis Error: Error code: 401 - Authentication Fails, Your api key: ****d5d9 is invalid (request_id: 43cb0e5c-2b8c-428c-ac43-6ffae27a9f80)"
   },
   "dim4_competitive": {
-    "analysis": "AI Analysis Error: Error code: 401 - Authentication Fails, Your api key: ****d5d9 is invalid (request_id: d8c4c518-d050-4612-9825-55e1cf6cfe8d)"
+    "analysis": "AI Analysis Error: Error code: 401 - Authentication Fails, Your api key: ****d5d9 is invalid (request_id: e245c9c3-80ed-48d2-b340-7bcc2e42d4c6)"
   },
   "dim5_macro": {
     "indices": {
       "HSI": {
-        "price": 22883.44,
-        "change_pct": 0.83
+        "price": 22694.77,
+        "change_pct": 2.11
       },
       "SPX": {
-        "price": 7297.49,
-        "change_pct": 1.6
+        "price": 7344.73,
+        "change_pct": 0.65
       },
       "USD/CNH": {
         "price": 6.65,
         "change_pct": 0.0
       },
       "US10Y": {
-        "price": 4.94,
-        "change_pct": 1.82
+        "price": 4.92,
+        "change_pct": -0.26
       }
     },
-    "analysis": "AI Analysis Error: Error code: 401 - Authentication Fails, Your api key: ****d5d9 is invalid (request_id: 8d197bf5-f5a9-402a-9a39-0c09fdc340ce)"
+    "analysis": "AI Analysis Error: Error code: 401 - Authentication Fails, Your api key: ****d5d9 is invalid (request_id: bc9db2bc-c57a-44b4-924b-3566ccc809ce)"
   },
-  "final_verdict": "AI Analysis Error: Error code: 401 - Authentication Fails, Your api key: ****d5d9 is invalid (request_id: 7be8c9c8-6863-4ee9-8786-6300b70741da)",
+  "final_verdict": "AI Analysis Error: Error code: 401 - Authentication Fails, Your api key: ****d5d9 is invalid (request_id: d018089d-23ce-411e-8a6c-4bba7a191b26)",
   "pair_direction": "short",
   "top_candidates": [
     {
@@ -105,11 +105,6 @@
     {
       "name": "蔚来-HK",
       "ticker": "9866.HK",
-      "score": 55.0
-    },
-    {
-      "name": "中兴通讯-A",
-      "ticker": "000063.SZ",
       "score": 55.0
     },
     {
@@ -141,7 +136,12 @@
       "name": "闻泰科技",
       "ticker": "600745.SS",
       "score": 48.0
+    },
+    {
+      "name": "美团",
+      "ticker": "3690.HK",
+      "score": 45.0
     }
   ],
-  "pair_recommendation": "AI Analysis Error: Error code: 401 - Authentication Fails, Your api key: ****d5d9 is invalid (request_id: 5e2f3646-73c5-4b38-8a64-959ea87935f4)"
+  "pair_recommendation": "AI Analysis Error: Error code: 401 - Authentication Fails, Your api key: ****d5d9 is invalid (request_id: acb84d5a-9b6c-4fad-bdc4-1f800e0b163b)"
 }

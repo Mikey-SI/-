@@ -1,19 +1,19 @@
 {
-  "timestamp": "2026-11-30T06:51:53.565089",
+  "timestamp": "2026-12-01T00:32:18.061147",
   "stocks": {
     "小米集团": {
       "ticker": "1810.HK",
       "name": "XIAOMI-W",
-      "price": 26.66,
-      "change": -1.14,
-      "change_pct": -4.1,
-      "volume": 213185880,
+      "price": 26.72,
+      "change": -1.08,
+      "change_pct": -3.88,
+      "volume": 287109512,
       "high": 27.7,
       "low": 25.96,
       "open": 27.68,
       "prev_close": 27.8,
-      "market_cap": 685726826496,
-      "pe_ratio": 19.602942,
+      "market_cap": 687270068224,
+      "pe_ratio": 20.242422,
       "52w_high": 43.64,
       "52w_low": 21.3,
       "date": "2026-11-30"
@@ -21,246 +21,258 @@
     "QQQ": {
       "ticker": "QQQ",
       "name": "Invesco QQQ Trust, Series 1",
-      "price": 650.99,
-      "change": 17.06,
-      "change_pct": 2.69,
-      "volume": 35503700,
-      "high": 651.34,
-      "low": 636.72,
-      "open": 645.72,
-      "prev_close": 633.93,
+      "price": 658.15,
+      "change": 7.16,
+      "change_pct": 1.1,
+      "volume": 48002141,
+      "high": 661.76,
+      "low": 653.39,
+      "open": 655.78,
+      "prev_close": 650.99,
       "market_cap": "N/A",
-      "pe_ratio": 26.814396,
+      "pe_ratio": 27.10932,
       "52w_high": 762.86,
       "52w_low": 555.6,
-      "date": "2026-11-27"
+      "date": "2026-11-30"
     },
     "Intel": {
       "ticker": "INTC",
       "name": "Intel Corporation",
-      "price": 57.4,
-      "change": 2.93,
-      "change_pct": 5.38,
-      "volume": 76574100,
-      "high": 58.38,
-      "low": 54.55,
-      "open": 56.55,
-      "prev_close": 54.47,
-      "market_cap": 305080991744,
+      "price": 59.2,
+      "change": 1.8,
+      "change_pct": 3.14,
+      "volume": 124868112,
+      "high": 59.57,
+      "low": 57.52,
+      "open": 58.14,
+      "prev_close": 57.4,
+      "market_cap": 314648002560,
       "pe_ratio": "N/A",
       "52w_high": 142.35,
       "52w_low": 34.95,
-      "date": "2026-11-27"
+      "date": "2026-11-30"
     },
     "微软": {
       "ticker": "MSFT",
       "name": "Microsoft Corporation",
-      "price": 492.85,
-      "change": 2.92,
-      "change_pct": 0.6,
-      "volume": 12489400,
-      "high": 500.47,
-      "low": 488.83,
-      "open": 499.76,
-      "prev_close": 489.93,
-      "market_cap": 3660000002048,
-      "pe_ratio": 25.72286,
+      "price": 487.2,
+      "change": -5.65,
+      "change_pct": -1.15,
+      "volume": 39885762,
+      "high": 495.87,
+      "low": 485.79,
+      "open": 494.62,
+      "prev_close": 492.85,
+      "market_cap": 3618042019840,
+      "pe_ratio": 25.427977,
       "52w_high": 559.15,
       "52w_low": 349.2,
-      "date": "2026-11-27"
+      "date": "2026-11-30"
     },
     "Bitcoin": {
       "ticker": "BTC-USD",
       "name": "Bitcoin USD",
-      "price": 59973.94,
-      "change": 652.52,
-      "change_pct": 1.1,
-      "volume": 25695774720,
-      "high": 60465.05,
-      "low": 59590.96,
-      "open": 59953.66,
-      "prev_close": 59321.42,
-      "market_cap": 1207252942848,
+      "price": 59392.76,
+      "change": -566.72,
+      "change_pct": -0.95,
+      "volume": 29921951744,
+      "high": 59542.01,
+      "low": 59256.99,
+      "open": 59542.01,
+      "prev_close": 59959.48,
+      "market_cap": 1192208498688,
       "pe_ratio": "N/A",
       "52w_high": 97860.6,
       "52w_low": 55149.566,
-      "date": "2026-11-30"
+      "date": "2026-12-01"
     }
   },
   "indices": {
     "标普500": {
       "ticker": "^GSPC",
       "name": "S&P 500",
-      "price": 7297.49,
-      "change": 114.71,
-      "change_pct": 1.6,
-      "volume": 2936150000,
-      "high": 7304.1,
-      "low": 7211.46,
-      "open": 7262.61,
-      "prev_close": 7182.78,
+      "price": 7344.73,
+      "change": 47.24,
+      "change_pct": 0.65,
+      "volume": 4565890000,
+      "high": 7372.7,
+      "low": 7304.94,
+      "open": 7328.27,
+      "prev_close": 7297.49,
       "market_cap": "N/A",
       "pe_ratio": "N/A",
       "52w_high": 7844.52,
       "52w_low": 6316.91,
-      "date": "2026-11-27"
+      "date": "2026-11-30"
     },
     "纳斯达克": {
       "ticker": "^IXIC",
       "name": "NASDAQ Composite",
-      "price": 24129.5,
-      "change": 543.7,
-      "change_pct": 2.31,
-      "volume": 5545100000,
-      "high": 24149.09,
-      "low": 23690.6,
-      "open": 23958.46,
-      "prev_close": 23585.8,
+      "price": 24479.21,
+      "change": 349.71,
+      "change_pct": 1.45,
+      "volume": 10990433000,
+      "high": 24573.59,
+      "low": 24238.25,
+      "open": 24263.16,
+      "prev_close": 24129.5,
       "market_cap": "N/A",
       "pe_ratio": "N/A",
       "52w_high": 27722.75,
       "52w_low": 20690.25,
-      "date": "2026-11-27"
+      "date": "2026-11-30"
     },
     "恒生指数": {
       "ticker": "^HSI",
       "name": "HANG SENG INDEX",
-      "price": 22878.44,
-      "change": 183.67,
-      "change_pct": 0.81,
-      "volume": 0,
-      "high": 22949.09,
-      "low": 22703.96,
-      "open": 22808.02,
-      "prev_close": 22694.77,
+      "price": 22694.77,
+      "change": 467.89,
+      "change_pct": 2.11,
+      "volume": 3892100000,
+      "high": 22781.03,
+      "low": 22263.7,
+      "open": 22263.7,
+      "prev_close": 22226.88,
       "market_cap": "N/A",
       "pe_ratio": "N/A",
       "52w_high": 28056.1,
       "52w_low": 21915.88,
-      "date": "2026-11-30"
+      "date": "2026-11-27"
     },
     "沪深300": {
       "ticker": "000300.SS",
       "name": "CSI 300 Index",
-      "price": 4110.28,
+      "price": 4114.32,
       "change": 0.0,
       "change_pct": 0.0,
-      "volume": 2521321120,
-      "high": 4118.92,
+      "volume": 1572622924,
+      "high": 4119.38,
       "low": 4026.77,
       "open": 4051.88,
-      "prev_close": 4110.28,
+      "prev_close": 4114.32,
       "market_cap": "N/A",
       "pe_ratio": "N/A",
-      "52w_high": 4118.9214,
-      "52w_low": 4026.766,
+      "52w_high": 4119.3843,
+      "52w_low": 3458.44,
       "date": "2026-11-30"
     },
     "道琼斯": {
       "ticker": "^DJI",
       "name": "Dow Jones Industrial Average",
-      "price": 50774.94,
-      "change": 591.99,
-      "change_pct": 1.18,
-      "volume": 365400000,
-      "high": 50830.19,
-      "low": 50398.29,
-      "open": 50458.86,
-      "prev_close": 50182.95,
+      "price": 50823.73,
+      "change": 48.79,
+      "change_pct": 0.1,
+      "volume": 827387718,
+      "high": 51073.18,
+      "low": 50754.22,
+      "open": 51012.51,
+      "prev_close": 50774.94,
       "market_cap": "N/A",
       "pe_ratio": "N/A",
       "52w_high": 54744.33,
       "52w_low": 45057.28,
-      "date": "2026-11-27"
+      "date": "2026-11-30"
     }
   },
   "news": {
     "xiaomi": [],
     "macro": [
       {
-        "title": "Third tanker hits naval mine in Strait of Hormuz, IRGC claims",
+        "title": "U.S. warns new Chinese rules pose 'heightened risks' for businesses",
         "source": "CNBC Top",
-        "published": "2026-11-30 02:34",
-        "link": "https://www.cnbc.com/2026/11/30/us-iran-war-trump-hormuz-tanker-mine-irgc.html"
+        "published": "2026-11-30 22:02",
+        "link": "https://www.cnbc.com/2026/11/30/trump-china-business-risks-nvidia.html"
       },
       {
-        "title": "Trump, Meloni hail Sánchez defeat as Spain's conservative party wins election",
+        "title": "Anthropic climbs above $100 for first time since debut as Amodei calls for AI curbs",
         "source": "CNBC Top",
-        "published": "2026-11-30 04:12",
-        "link": "https://www.cnbc.com/2026/11/30/spain-election-feijoo-sanchez.html"
+        "published": "2026-11-30 21:16",
+        "link": "https://www.cnbc.com/2026/11/30/anthropic-delays-ai-model-pretraining-january.html"
       },
       {
-        "title": "'Big Modi fan': Trump praises Indian prime minister for economy after calling it ‘dead’ last year",
+        "title": "Stock futures rise after S&P 500 posts third straight monthly loss: Live updates",
         "source": "CNBC Top",
-        "published": "2026-11-30 05:11",
-        "link": "https://www.cnbc.com/2026/11/30/trump-modi-india-growth-trade-deal.html"
+        "published": "2026-12-01 00:11",
+        "link": "https://www.cnbc.com/2026/11/30/stock-market-today-live-updates.html"
       },
       {
-        "title": "China-U.S. AI gap could widen as Washington cracks down on chip access",
+        "title": "Law firm that beat Trump's 'liberation day' tariffs weighs suit against new proposed duties",
         "source": "CNBC Top",
-        "published": "2026-11-29 23:03",
-        "link": "https://www.cnbc.com/2026/11/30/us-chip-curbs-china-ai-models.html"
+        "published": "2026-11-30 22:00",
+        "link": "https://www.cnbc.com/2026/11/30/trump-tariffs-lawsuit-section-301.html"
       },
       {
-        "title": "What Jensen Huang says next week is pivotal for the AI trade. Here's what's ahead",
+        "title": "Trump-backed World Liberty had a $105 million crypto pool that now leaves lenders with almost nothing",
         "source": "CNBC Top",
-        "published": "2026-11-29 20:22",
-        "link": "https://www.cnbc.com/2026/11/29/stock-market-next-week-outlook-for-nov-30-dec-4-2026.html"
+        "published": "2026-11-30 15:26",
+        "link": "https://www.cnbc.com/2026/11/30/world-liberty-crypto-pool-lender-withdrawal-crunch.html"
       },
       {
-        "title": "Musk's SpaceX denies Post report Iran used Starlink against U.S. forces, demands retraction",
+        "title": "CNBC's The China Connection newsletter: World after Nvidia",
         "source": "CNBC Top",
-        "published": "2026-11-29 23:43",
-        "link": "https://www.cnbc.com/2026/11/29/elon-musk-spacex-starlink-iran-us-military.html"
+        "published": "2026-11-30 23:00",
+        "link": "https://www.cnbc.com/2026/11/30/cnbcs-the-china-connection-newsletter-world-after-nvidia.html"
       },
       {
-        "title": "Bank of Japan flags monthly core inflation could exceed 3% in 2027, raising rate hike expectations",
+        "title": "Obamacare subsidies could return in 2027 as Democrats take Congress",
         "source": "CNBC Top",
-        "published": "2026-11-30 06:43",
-        "link": "https://www.cnbc.com/2026/11/30/japan-inflation-boj-kazuo-ueda.html"
+        "published": "2026-11-30 18:26",
+        "link": "https://www.cnbc.com/2026/11/30/obamacare-aca-subsidies-democrats-trump-republicans-2027.html"
       },
       {
-        "title": "OPEC+ fails to make progress on key 2027 decisions as rifts emerge",
-        "source": "CNBC Top",
-        "published": "2026-11-29 20:09",
-        "link": "https://www.cnbc.com/2026/11/29/opec-oil-output-iran-war.html"
+        "title": "Nvidia strengthens AI chip export controls as Jensen Huang heads to Congress",
+        "source": "CNBC Tech",
+        "published": "2026-11-30 16:01",
+        "link": "https://www.cnbc.com/2026/11/30/nvidia-ai-chip-export-controls-jensen-huang.html"
       },
       {
-        "title": "AI is tackling one of healthcare’s least glamorous problems: The staff rota",
-        "source": "CNBC Top",
-        "published": "2026-11-29 06:00",
-        "link": "https://www.cnbc.com/2026/11/29/ai-hospital-staff-scheduling-paperwork.html"
+        "title": "Tech on a tear but Nvidia CEO testimony looms over the AI trade",
+        "source": "CNBC Tech",
+        "published": "2026-11-30 11:54",
+        "link": "https://www.cnbc.com/2026/11/30/tech-on-a-tear-but-nvidia-ceo-testimony-looms-over-the-ai-trade.html"
       },
       {
-        "title": "China's factory activity contracts for a second month in November as economy falters",
-        "source": "CNBC Top",
-        "published": "2026-11-30 02:47",
-        "link": "https://www.cnbc.com/2026/11/30/china-economy-pmi-october-.html"
+        "title": "Amazon unveils AI-powered word processor, spreadsheet apps to challenge Microsoft",
+        "source": "CNBC Tech",
+        "published": "2026-11-30 23:39",
+        "link": "https://www.cnbc.com/2026/11/30/aws-quick-docs-sheets-slides-microsoft.html"
       }
     ],
     "qqq_intel": [
       {
-        "title": "Nasdaq futures rise as Wall Street tries to build on last week’s bounce: Live updates",
+        "title": "Democrats slam House intelligence panel leadership's exclusion from Huang interview",
         "source": "CNBC Top",
-        "published": "2026-11-30 06:42",
-        "link": "https://www.cnbc.com/2026/11/29/stock-market-today-live-updates.html"
-      },
-      {
-        "title": "Nvidia chip buyers told to rule out Chinese renters to purchase GPUs, sources say",
-        "source": "CNBC Tech",
-        "published": "2026-11-26 17:04",
-        "link": "https://www.cnbc.com/2026/11/26/neoclouds-nvidia-china-ai.html"
+        "published": "2026-11-30 22:34",
+        "link": "https://www.cnbc.com/2026/11/30/jensen-huang-nvidia-congress.html"
       }
     ],
     "tech": [
       {
-        "title": "Forget fintechs: it’s Victorian building societies driving UK competition",
+        "title": "Trump media group dumps bitcoin to fund $1bn debt pay-off",
         "source": "FT Markets",
-        "published": "2026-11-29 05:00",
-        "link": "https://www.ft.com/content/0c8b61ec-8b46-44b9-a521-ba34783f11b3?syn-25a6b1a6=1"
+        "published": "2026-11-30 23:19",
+        "link": "https://www.ft.com/content/c455b305-becb-4974-97cc-362f36b5b5d3?syn-25a6b1a6=1"
       }
     ],
     "market": [
+      {
+        "title": "Bill Ackman sees a ‘bull run’ to end 2026",
+        "source": "CNBC Top",
+        "published": "2026-11-30 13:39",
+        "link": "https://www.cnbc.com/2026/11/30/bill-ackman-sees-a-bull-run-to-end-2026.html"
+      },
+      {
+        "title": "Stocks making the biggest moves Monday: Bloom Energy, Anthropic, CrowdStrike, Netlist, Bath & Body Works and more",
+        "source": "CNBC Top",
+        "published": "2026-11-30 21:48",
+        "link": "https://www.cnbc.com/2026/11/30/stocks-moving-the-most-today-live-updates.html"
+      },
+      {
+        "title": "Markets threaten to force hand of policymakers and companies",
+        "source": "FT Markets",
+        "published": "2026-11-30 08:30",
+        "link": "https://www.ft.com/content/52b0e15e-e3ea-4dec-af53-b3cc84230340?syn-25a6b1a6=1"
+      },
       {
         "title": "Chinese Investors With Few Options Turn to Dividends",
         "source": "WSJ Markets",
@@ -278,32 +290,32 @@
   "sentiment": {
     "qqq_intel": {
       "overall_sentiment": "unknown",
-      "raw_analysis": "AI Analysis Error: Error code: 401 - Authentication Fails, Your api key: ****d5d9 is invalid (request_id: f5b52457-0b65-4b39-8ca6-263beb8f8b27)"
+      "raw_analysis": "AI Analysis Error: Error code: 401 - Authentication Fails, Your api key: ****d5d9 is invalid (request_id: 849c255c-b1a5-43fa-b6d8-3f5e6dfe6b7c)"
     },
     "macro": {
       "overall_sentiment": "unknown",
-      "raw_analysis": "AI Analysis Error: Error code: 401 - Authentication Fails, Your api key: ****d5d9 is invalid (request_id: ba79e114-f2fc-44d0-868d-9e7c4d167c33)"
+      "raw_analysis": "AI Analysis Error: Error code: 401 - Authentication Fails, Your api key: ****d5d9 is invalid (request_id: f8796a40-eb0f-44ac-a3f4-d7d7b3411e3b)"
     }
   },
   "keywords": {
-    "raw": "AI Analysis Error: Error code: 401 - Authentication Fails, Your api key: ****d5d9 is invalid (request_id: 8f81bfd2-83ef-4451-ac2f-451c97f8d221)"
+    "raw": "AI Analysis Error: Error code: 401 - Authentication Fails, Your api key: ****d5d9 is invalid (request_id: b757daeb-db57-4df8-8d25-8b8bf9d06296)"
   },
-  "briefing": "AI Analysis Error: Error code: 401 - Authentication Fails, Your api key: ****d5d9 is invalid (request_id: 3c7988fb-bd40-4ff4-bd4f-080c9e7150d8)",
+  "briefing": "AI Analysis Error: Error code: 401 - Authentication Fails, Your api key: ****d5d9 is invalid (request_id: 9e424b30-71f4-4086-ba6b-169423195152)",
   "mood": {
-    "mood": "happy",
-    "emoji": "😊☀️",
-    "greeting": "Good vibes today! 今天心情不错~",
-    "tone": "warm, optimistic, friendly with occasional humor",
-    "sign_off": "今天的心情：阳光灿烂的好日子 ☀️ Keep smiling!",
-    "vibe": "Feeling good, sipping my coffee with a smile"
+    "mood": "calm",
+    "emoji": "😌☕",
+    "greeting": "平静的一天，让我们理性看看市场~ A balanced day ahead.",
+    "tone": "composed, thoughtful, zen-like wisdom with gentle humor",
+    "sign_off": "今天的心情：喝杯咖啡看云卷云舒 ☕ Stay chill.",
+    "vibe": "Peaceful mind, clear analysis"
   },
   "briefing_sigma": "Gemini Analysis Error: Error code: 400\n(请检查 .env 中的 GEMINI_BASE_URL 是否正确填写了同学提供的接口地址)",
   "mood_sigma": {
-    "mood": "calculated",
-    "emoji": "♟️💼",
+    "mood": "bored",
+    "emoji": "🥱🕰️",
     "greeting": "Gentlemen, let's dissect the capital flow.",
-    "tone": "analytical, sharp, professional, slightly arrogant",
-    "sign_off": "Sigma @ 财富自由之路 | 逻辑重于情绪，数据说明一切",
+    "tone": "dismissive of retail traders, highly selective, looking for real setups",
+    "sign_off": "Sigma @ 财富自由之路 | 真正的猎手懂得等待",
     "vibe": "Adjusting the Rolex, executing algorithmic trades with precision."
   }
 }
