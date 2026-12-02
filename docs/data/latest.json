@@ -1,19 +1,19 @@
 {
-  "timestamp": "2026-12-02T09:38:24.618023",
+  "timestamp": "2026-12-02T20:36:57.342687",
   "stocks": {
     "小米集团": {
       "ticker": "1810.HK",
       "name": "XIAOMI-W",
-      "price": 24.92,
-      "change": -0.74,
-      "change_pct": -2.88,
+      "price": NaN,
+      "change": NaN,
+      "change_pct": NaN,
       "volume": 181749718,
-      "high": 25.74,
-      "low": 24.78,
-      "open": 25.34,
+      "high": NaN,
+      "low": NaN,
+      "open": NaN,
       "prev_close": 25.66,
       "market_cap": 640971964416,
-      "pe_ratio": 18.878788,
+      "pe_ratio": 19.022902,
       "52w_high": 43.64,
       "52w_low": 21.3,
       "date": "2026-12-02"
@@ -21,66 +21,66 @@
     "QQQ": {
       "ticker": "QQQ",
       "name": "Invesco QQQ Trust, Series 1",
-      "price": 670.01,
-      "change": 11.86,
-      "change_pct": 1.8,
-      "volume": 49751600,
-      "high": 671.01,
-      "low": 659.5,
-      "open": 661.38,
-      "prev_close": 658.15,
+      "price": 668.17,
+      "change": -1.84,
+      "change_pct": -0.27,
+      "volume": 29936232,
+      "high": 669.61,
+      "low": 662.01,
+      "open": 665.44,
+      "prev_close": 670.01,
       "market_cap": "N/A",
-      "pe_ratio": 27.597834,
+      "pe_ratio": 27.52225,
       "52w_high": 762.86,
       "52w_low": 555.6,
-      "date": "2026-12-01"
+      "date": "2026-12-02"
     },
     "Intel": {
       "ticker": "INTC",
       "name": "Intel Corporation",
-      "price": 62.54,
-      "change": 3.34,
-      "change_pct": 5.64,
-      "volume": 102793400,
-      "high": 63.09,
-      "low": 59.64,
-      "open": 60.02,
-      "prev_close": 59.2,
-      "market_cap": 332400099328,
+      "price": 61.15,
+      "change": -1.4,
+      "change_pct": -2.23,
+      "volume": 70737260,
+      "high": 61.74,
+      "low": 58.82,
+      "open": 60.8,
+      "prev_close": 62.54,
+      "market_cap": 324959600640,
       "pe_ratio": "N/A",
       "52w_high": 142.35,
       "52w_low": 34.95,
-      "date": "2026-12-01"
+      "date": "2026-12-02"
     },
     "微软": {
       "ticker": "MSFT",
       "name": "Microsoft Corporation",
-      "price": 475.46,
-      "change": -11.74,
-      "change_pct": -2.41,
-      "volume": 34178800,
-      "high": 484.8,
-      "low": 471.96,
-      "open": 484.3,
-      "prev_close": 487.2,
-      "market_cap": 3530858430464,
-      "pe_ratio": 24.815239,
+      "price": 477.25,
+      "change": 1.79,
+      "change_pct": 0.38,
+      "volume": 13973503,
+      "high": 478.22,
+      "low": 468.07,
+      "open": 475.95,
+      "prev_close": 475.46,
+      "market_cap": 3543780032512,
+      "pe_ratio": 24.906055,
       "52w_high": 559.15,
       "52w_low": 349.2,
-      "date": "2026-12-01"
+      "date": "2026-12-02"
     },
     "Bitcoin": {
       "ticker": "BTC-USD",
       "name": "Bitcoin USD",
-      "price": 59735.91,
-      "change": 114.33,
-      "change_pct": 0.19,
-      "volume": 26405484544,
+      "price": 59697.6,
+      "change": 76.02,
+      "change_pct": 0.13,
+      "volume": 23335657472,
       "high": 60433.88,
-      "low": 59568.38,
+      "low": 59248.05,
       "open": 59632.45,
       "prev_close": 59621.58,
-      "market_cap": 1202932809728,
+      "market_cap": 1200516235264,
       "pe_ratio": "N/A",
       "52w_high": 97860.6,
       "52w_low": 55149.566,
@@ -91,53 +91,53 @@
     "标普500": {
       "ticker": "^GSPC",
       "name": "S&P 500",
-      "price": 7404.2,
-      "change": 59.47,
-      "change_pct": 0.81,
-      "volume": 5674420000,
-      "high": 7417.36,
-      "low": 7350.23,
-      "open": 7368.47,
-      "prev_close": 7344.73,
+      "price": 7416.0,
+      "change": 11.8,
+      "change_pct": 0.16,
+      "volume": 1962851000,
+      "high": 7427.36,
+      "low": 7381.75,
+      "open": 7390.68,
+      "prev_close": 7404.2,
       "market_cap": "N/A",
       "pe_ratio": "N/A",
       "52w_high": 7844.52,
       "52w_low": 6316.91,
-      "date": "2026-12-01"
+      "date": "2026-12-02"
     },
     "纳斯达克": {
       "ticker": "^IXIC",
       "name": "NASDAQ Composite",
-      "price": 24800.05,
-      "change": 320.84,
-      "change_pct": 1.31,
-      "volume": 9503560000,
-      "high": 24841.78,
-      "low": 24491.31,
-      "open": 24566.44,
-      "prev_close": 24479.21,
+      "price": 24752.71,
+      "change": -47.34,
+      "change_pct": -0.19,
+      "volume": 5806429000,
+      "high": 24782.67,
+      "low": 24551.68,
+      "open": 24681.47,
+      "prev_close": 24800.05,
       "market_cap": "N/A",
       "pe_ratio": "N/A",
       "52w_high": 27722.75,
       "52w_low": 20690.25,
-      "date": "2026-12-01"
+      "date": "2026-12-02"
     },
     "恒生指数": {
       "ticker": "^HSI",
       "name": "HANG SENG INDEX",
-      "price": 22663.35,
-      "change": -137.54,
-      "change_pct": -0.6,
-      "volume": 0,
-      "high": 22721.59,
-      "low": 22466.87,
-      "open": 22635.02,
-      "prev_close": 22800.89,
+      "price": 22800.89,
+      "change": -101.54,
+      "change_pct": -0.44,
+      "volume": 3282300000,
+      "high": 22805.43,
+      "low": 22596.77,
+      "open": 22640.95,
+      "prev_close": 22902.43,
       "market_cap": "N/A",
       "pe_ratio": "N/A",
       "52w_high": 28056.1,
       "52w_low": 21915.88,
-      "date": "2026-12-02"
+      "date": "2026-12-01"
     },
     "沪深300": {
       "ticker": "000300.SS",
@@ -159,86 +159,111 @@
     "道琼斯": {
       "ticker": "^DJI",
       "name": "Dow Jones Industrial Average",
-      "price": 50935.33,
-      "change": 111.6,
-      "change_pct": 0.22,
-      "volume": 606390000,
-      "high": 51070.89,
-      "low": 50703.33,
-      "open": 50771.17,
-      "prev_close": 50823.73,
+      "price": 51356.52,
+      "change": 421.19,
+      "change_pct": 0.83,
+      "volume": 366322714,
+      "high": 51429.33,
+      "low": 50952.09,
+      "open": 50952.09,
+      "prev_close": 50935.33,
       "market_cap": "N/A",
       "pe_ratio": "N/A",
       "52w_high": 54744.33,
       "52w_low": 45057.28,
-      "date": "2026-12-01"
+      "date": "2026-12-02"
     }
   },
   "news": {
     "xiaomi": [],
     "macro": [
       {
-        "title": "Warren Buffett, the billionaire sage of investing, dies at age 96",
+        "title": "Amazon's Twitch CEO plans to leave livestreaming site after nearly four years",
         "source": "CNBC Top",
-        "published": "2026-12-02 01:10",
-        "link": "https://www.cnbc.com/2026/12/01/warren-buffett-dies-at-age-96.html"
+        "published": "2026-12-02 20:26",
+        "link": "https://www.cnbc.com/2026/12/02/amazons-twitch-ceo-to-step-down-from-livestreamer.html"
       },
       {
-        "title": "Warren Buffett bet on Japan when few others would. It became a $20 billion triumph",
+        "title": "Google to invest $17 billion in new Georgia data center campus",
         "source": "CNBC Top",
-        "published": "2026-12-02 04:21",
-        "link": "https://www.cnbc.com/2026/12/02/warren-buffett-berkshire-japan-trading-houses-.html"
+        "published": "2026-12-02 19:58",
+        "link": "https://www.cnbc.com/2026/12/02/google-to-invest-17-billion-in-new-georgia-data-center-campus.html"
       },
       {
-        "title": "Nvidia CEO Jensen Huang had ‘willful blindness’ on chips and national security, Mast says",
+        "title": "Dow jumps 400 points, but Nasdaq falls as Nvidia struggles: Live updates",
         "source": "CNBC Top",
-        "published": "2026-12-02 03:32",
-        "link": "https://www.cnbc.com/2026/12/01/jensen-huang-had-willful-blindness-on-chips-and-national-security-gop-rep-says-after-nvidia-ceo-testimony.html"
-      },
-      {
-        "title": "S&P 500 futures edge lower after stocks begin December on a positive note: Live updates",
-        "source": "CNBC Top",
-        "published": "2026-12-02 09:28",
+        "published": "2026-12-02 20:31",
         "link": "https://www.cnbc.com/2026/12/01/stock-market-today-live-updates.html"
       },
       {
-        "title": "Senate Democrats move to curb Iran war funds as oil slips past U.S. blockade",
-        "source": "CNBC Top",
-        "published": "2026-12-02 06:43",
-        "link": "https://www.cnbc.com/2026/12/02/iran-trump-hormuz-oil-.html"
+        "title": "CNBC CFO Summit live updates: The future of AI, policy and the economy",
+        "source": "CNBC Tech",
+        "published": "2026-12-02 20:28",
+        "link": "https://www.cnbc.com/2026/12/02/cnbc-cfo-summit-2026-live-updates.html"
       },
       {
-        "title": "House passes BAAJA permitting bill sought by energy, tech sectors",
-        "source": "CNBC Top",
-        "published": "2026-12-01 23:04",
-        "link": "https://www.cnbc.com/2026/12/01/baaja-permitting-bill-house-vote-trump.html"
+        "title": "Jensen Huang admitted that Nvidia chips had been diverted to China, lawmakers say",
+        "source": "CNBC Tech",
+        "published": "2026-12-02 17:48",
+        "link": "https://www.cnbc.com/2026/12/02/jensen-huang-nvidia-chips-china-testimony.html"
       },
       {
-        "title": "Allegiant Air to install Amazon Leo Wi-Fi, the last major U.S. carrier to add in-flight internet",
-        "source": "CNBC Top",
-        "published": "2026-12-02 06:00",
-        "link": "https://www.cnbc.com/2026/12/02/allegiant-air-amazon-leo-wifi.html"
-      },
-      {
-        "title": "Remembering the life and legacy of billionaire investor Warren Buffett",
-        "source": "CNBC Top",
-        "published": "2026-12-02 02:29",
-        "link": "https://www.cnbc.com/video/2026/12/01/remembering-the-life-and-legacy-of-billionaire-investor-warren-buffett.html"
+        "title": "Musk's push to acquire Starlink Mobile spectrum faces opposition from Ukrainian Americans",
+        "source": "CNBC Tech",
+        "published": "2026-12-02 12:06",
+        "link": "https://www.cnbc.com/2026/12/01/musk-push-to-buy-starlink-spectrum-in-us-opposed-by-ukrainian-americans.html"
       },
       {
         "title": "Senate banking chair ‘prepared to compel’ Lutnick to testify on Nvidia after he backs out",
-        "source": "CNBC Top",
+        "source": "CNBC Tech",
         "published": "2026-12-02 04:20",
         "link": "https://www.cnbc.com/2026/12/01/lutnick-senate-testimony-nvidia-huang.html"
       },
       {
-        "title": "Nvidia’s Jensen Huang says he didn’t believe Alice Huang was a Chinese spy",
-        "source": "CNBC Top",
-        "published": "2026-12-02 04:12",
-        "link": "https://www.cnbc.com/2026/12/01/nvidia-jensen-huang-congress-china-testimony.html"
+        "title": "House passes BAAJA permitting bill sought by energy, tech sectors",
+        "source": "CNBC Tech",
+        "published": "2026-12-01 23:04",
+        "link": "https://www.cnbc.com/2026/12/01/baaja-permitting-bill-house-vote-trump.html"
+      },
+      {
+        "title": "Okta sinks 8% as Q3 earnings beat but guidance comes in light",
+        "source": "CNBC Tech",
+        "published": "2026-12-01 21:33",
+        "link": "https://www.cnbc.com/2026/12/01/okta-okta-earnings-q3-2027-.html"
+      },
+      {
+        "title": "Crypto may have grown up, but the Trump token crash shows a Wild West flavor remains",
+        "source": "CNBC Tech",
+        "published": "2026-12-01 22:08",
+        "link": "https://www.cnbc.com/2026/12/01/crypto-may-have-grown-up-but-the-trump-token-crash-shows-a-wild-west-flavor-remains-.html"
       }
     ],
-    "qqq_intel": [],
+    "qqq_intel": [
+      {
+        "title": "Warren, Wyden question whether Nvidia changed accounting practices to hide suspect chip sales",
+        "source": "CNBC Top",
+        "published": "2026-12-02 20:08",
+        "link": "https://www.cnbc.com/2026/12/02/warren-wyden-nvidia-accounting-china-chip-smuggling.html"
+      },
+      {
+        "title": "Lutnick will sit for ‘transcribed interview’ about Nvidia before Senate banking on Dec. 17",
+        "source": "CNBC Top",
+        "published": "2026-12-02 20:05",
+        "link": "https://www.cnbc.com/2026/12/02/howard-lutnick-nvidia-china-senate-banking.html"
+      },
+      {
+        "title": "Nvidia not under investigation for illegal chip sales, Blanche says as general counsel testifies",
+        "source": "CNBC Top",
+        "published": "2026-12-02 20:21",
+        "link": "https://www.cnbc.com/2026/12/02/jensen-huang-nvidia-tim-teter-congress.html"
+      },
+      {
+        "title": "US tech stocks fall after Huang’s testimony in Washington",
+        "source": "FT Markets",
+        "published": "2026-12-02 14:32",
+        "link": "https://www.ft.com/content/07011a99-7278-44a2-b62c-3daa4a31d410?syn-25a6b1a6=1"
+      }
+    ],
     "tech": [
       {
         "title": "Microsoft Outlook outage could cost nearly $500 million in lost revenue, exec says",
@@ -249,10 +274,22 @@
     ],
     "market": [
       {
-        "title": "Warren Buffett was the best investor in history. He taught us all the wonders of the stock market",
+        "title": "Remembering Warren Buffett: Kevin Warsh, Jamie Dimon and other leaders mourn investing legend: Live updates",
         "source": "CNBC Top",
-        "published": "2026-12-02 01:08",
-        "link": "https://www.cnbc.com/2026/12/01/warren-buffett-dies-jim-cramer-tribute.html"
+        "published": "2026-12-02 20:24",
+        "link": "https://www.cnbc.com/2026/12/01/warren-buffett-death-live-updates.html"
+      },
+      {
+        "title": "The 'VIX' just did something it hasn't done in 40 years",
+        "source": "CNBC Top",
+        "published": "2026-12-02 19:11",
+        "link": "https://www.cnbc.com/2026/12/02/the-vix-just-did-something-it-hasnt-done-in-40-years.html"
+      },
+      {
+        "title": "Investing world mourns the loss of Warren Buffett",
+        "source": "CNBC Tech",
+        "published": "2026-12-02 11:22",
+        "link": "https://www.cnbc.com/2026/12/02/investing-world-mourns-warren-buffett-loss.html"
       },
       {
         "title": "Chinese Investors With Few Options Turn to Dividends",
@@ -269,30 +306,34 @@
     ]
   },
   "sentiment": {
+    "qqq_intel": {
+      "overall_sentiment": "unknown",
+      "raw_analysis": "AI Analysis Error: Error code: 401 - Authentication Fails, Your api key: ****d5d9 is invalid (request_id: 3b316ad3-e309-4c67-bebf-2b4d2ce39d6a)"
+    },
     "macro": {
       "overall_sentiment": "unknown",
-      "raw_analysis": "AI Analysis Error: Error code: 401 - Authentication Fails, Your api key: ****d5d9 is invalid (request_id: 09ba5b86-e74c-48ae-9ad1-3e15c321c190)"
+      "raw_analysis": "AI Analysis Error: Error code: 401 - Authentication Fails, Your api key: ****d5d9 is invalid (request_id: e68eba67-b767-4a9c-ae89-7d4f5a35d041)"
     }
   },
   "keywords": {
-    "raw": "AI Analysis Error: Error code: 401 - Authentication Fails, Your api key: ****d5d9 is invalid (request_id: 0f8d4e70-03a3-4722-a555-47c95fe4bf28)"
+    "raw": "AI Analysis Error: Error code: 401 - Authentication Fails, Your api key: ****d5d9 is invalid (request_id: cbdeb548-bfc6-4b72-a537-af9b9619a8f4)"
   },
-  "briefing": "AI Analysis Error: Error code: 401 - Authentication Fails, Your api key: ****d5d9 is invalid (request_id: 5abc2b14-7c9b-4b61-947d-708af2197958)",
+  "briefing": "AI Analysis Error: Error code: 401 - Authentication Fails, Your api key: ****d5d9 is invalid (request_id: 9fcbad71-7431-433e-aac7-97223d42cfac)",
   "mood": {
-    "mood": "calm",
-    "emoji": "😌☕",
-    "greeting": "平静的一天，让我们理性看看市场~ A balanced day ahead.",
-    "tone": "composed, thoughtful, zen-like wisdom with gentle humor",
-    "sign_off": "今天的心情：喝杯咖啡看云卷云舒 ☕ Stay chill.",
-    "vibe": "Peaceful mind, clear analysis"
+    "mood": "panicking",
+    "emoji": "🔥😱",
+    "greeting": "RED ALERT! 今天市场一片血海...深呼吸...我来帮你分析。",
+    "tone": "urgent but still trying to stay calm, dramatic but informative, like a war correspondent",
+    "sign_off": "今天的心情：想躲在被子里不出来 🫠 但明天太阳照常升起！",
+    "vibe": "Stress-eating chips while analyzing charts at 3am"
   },
   "briefing_sigma": "Gemini Analysis Error: Error code: 400\n(请检查 .env 中的 GEMINI_BASE_URL 是否正确填写了同学提供的接口地址)",
   "mood_sigma": {
-    "mood": "bored",
-    "emoji": "🥱🕰️",
+    "mood": "clinical",
+    "emoji": "🧊📊",
     "greeting": "Gentlemen, let's dissect the capital flow.",
-    "tone": "dismissive of retail traders, highly selective, looking for real setups",
-    "sign_off": "Sigma @ 财富自由之路 | 真正的猎手懂得等待",
+    "tone": "cold, purely objective, risk-management focused, zero panic",
+    "sign_off": "Sigma @ 财富自由之路 | 敬畏市场，但绝不屈服于市场",
     "vibe": "Adjusting the Rolex, executing algorithmic trades with precision."
   }
 }
