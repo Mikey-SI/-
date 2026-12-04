@@ -1,5 +1,5 @@
 {
-  "timestamp": "2026-12-03T14:01:19.390412",
+  "timestamp": "2026-12-04T00:13:10.194244",
   "target": "1810.HK",
   "dim1_fundamentals": {
     "data": {
@@ -8,13 +8,13 @@
       "sector": "Technology",
       "industry": "Consumer Electronics",
       "market_cap": 628625833984,
-      "enterprise_value": 574908858368,
-      "pe_ratio": 17.970589,
-      "forward_pe": 17.146263,
+      "enterprise_value": 562602901504,
+      "pe_ratio": 18.65649,
+      "forward_pe": 17.217226,
       "peg_ratio": 36.65,
       "pb_ratio": 1.9585972,
       "ps_ratio": 1.4544141,
-      "ev_ebitda": 25.743,
+      "ev_ebitda": 25.192,
       "revenue": 432219291648,
       "revenue_growth": -0.052,
       "gross_margins": 0.20683001,
@@ -31,10 +31,10 @@
       "52w_low": 21.3,
       "50d_avg": 26.9648,
       "200d_avg": 28.6405,
-      "analyst_target": 33.536148,
+      "analyst_target": 33.507633,
       "recommendation": "buy"
     },
-    "analysis": "AI Analysis Error: Error code: 401 - Authentication Fails, Your api key: ****d5d9 is invalid (request_id: cadecafa-1105-461f-ba03-c3a6dbfc3420)"
+    "analysis": "AI Analysis Error: Error code: 401 - Authentication Fails, Your api key: ****d5d9 is invalid (request_id: 6c2711df-5ca2-4879-a98b-1686026a4028)"
   },
   "dim2_technicals": {
     "data": {
@@ -58,38 +58,38 @@
       "above_ma60": false,
       "trend": "MIXED"
     },
-    "analysis": "AI Analysis Error: Error code: 401 - Authentication Fails, Your api key: ****d5d9 is invalid (request_id: 59ab15cb-476d-4d35-9660-3d3cad6cd2da)"
+    "analysis": "AI Analysis Error: Error code: 401 - Authentication Fails, Your api key: ****d5d9 is invalid (request_id: 6e1cb25e-72aa-4c0e-871a-5fb45279d014)"
   },
   "dim3_sentiment": {
     "article_count": 0,
     "headlines": [],
-    "analysis": "AI Analysis Error: Error code: 401 - Authentication Fails, Your api key: ****d5d9 is invalid (request_id: 3895dad1-9732-4f5f-bf40-84c9356f7602)"
+    "analysis": "AI Analysis Error: Error code: 401 - Authentication Fails, Your api key: ****d5d9 is invalid (request_id: e37c385a-9c1b-44c8-8e3e-7714cb5073a0)"
   },
   "dim4_competitive": {
-    "analysis": "AI Analysis Error: Error code: 401 - Authentication Fails, Your api key: ****d5d9 is invalid (request_id: 32262e43-b6ef-4455-85ac-6c6997107e8a)"
+    "analysis": "AI Analysis Error: Error code: 401 - Authentication Fails, Your api key: ****d5d9 is invalid (request_id: e21d1297-afa6-4fee-902d-893fcd223df9)"
   },
   "dim5_macro": {
     "indices": {
       "HSI": {
-        "price": 22536.62,
-        "change_pct": -0.56
+        "price": 22663.35,
+        "change_pct": -0.6
       },
       "SPX": {
-        "price": 7401.26,
-        "change_pct": -0.04
+        "price": 7405.98,
+        "change_pct": 0.06
       },
       "USD/CNH": {
         "price": 6.66,
         "change_pct": 0.0
       },
       "US10Y": {
-        "price": 5.03,
-        "change_pct": -0.95
+        "price": 5.08,
+        "change_pct": -0.0
       }
     },
-    "analysis": "AI Analysis Error: Error code: 401 - Authentication Fails, Your api key: ****d5d9 is invalid (request_id: 9cc0c75d-2af4-4ea1-8735-379999fa8ea6)"
+    "analysis": "AI Analysis Error: Error code: 401 - Authentication Fails, Your api key: ****d5d9 is invalid (request_id: a2621621-1928-414c-b199-63c4d5d33de6)"
   },
-  "final_verdict": "AI Analysis Error: Error code: 401 - Authentication Fails, Your api key: ****d5d9 is invalid (request_id: 8d8b7ffc-45d1-479c-b652-173e147b0d60)",
+  "final_verdict": "AI Analysis Error: Error code: 401 - Authentication Fails, Your api key: ****d5d9 is invalid (request_id: 13de89b2-2a13-4208-9626-d9a500faed26)",
   "pair_direction": "short",
   "top_candidates": [
     {
@@ -143,5 +143,5 @@
       "score": 45.0
     }
   ],
-  "pair_recommendation": "AI Analysis Error: Error code: 401 - Authentication Fails, Your api key: ****d5d9 is invalid (request_id: 974a8f63-0a9f-43ab-8165-499a4378f055)"
+  "pair_recommendation": "AI Analysis Error: Error code: 401 - Authentication Fails, Your api key: ****d5d9 is invalid (request_id: ae061211-42af-4daf-95cf-88c91fb1f3a1)"
 }
