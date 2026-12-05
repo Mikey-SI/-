@@ -1,19 +1,19 @@
 {
-  "timestamp": "2026-12-04T19:59:53.794575",
+  "timestamp": "2026-12-05T06:36:23.615015",
   "stocks": {
     "小米集团": {
       "ticker": "1810.HK",
       "name": "XIAOMI-W",
-      "price": NaN,
-      "change": NaN,
-      "change_pct": NaN,
-      "volume": 258593874,
-      "high": NaN,
-      "low": NaN,
-      "open": NaN,
+      "price": 24.02,
+      "change": -0.42,
+      "change_pct": -1.72,
+      "volume": 258593674,
+      "high": 24.88,
+      "low": 23.72,
+      "open": 24.22,
       "prev_close": 24.44,
       "market_cap": 617822879744,
-      "pe_ratio": 17.661764,
+      "pe_ratio": 17.925373,
       "52w_high": 43.64,
       "52w_low": 21.3,
       "date": "2026-12-04"
@@ -21,16 +21,16 @@
     "QQQ": {
       "ticker": "QQQ",
       "name": "Invesco QQQ Trust, Series 1",
-      "price": 655.67,
-      "change": -16.49,
-      "change_pct": -2.45,
-      "volume": 34633504,
-      "high": 663.9,
-      "low": 653.57,
-      "open": 660.78,
+      "price": 654.41,
+      "change": -17.75,
+      "change_pct": -2.64,
+      "volume": 53018200,
+      "high": 663.93,
+      "low": 652.06,
+      "open": 660.76,
       "prev_close": 672.16,
       "market_cap": "N/A",
-      "pe_ratio": 24.62736,
+      "pe_ratio": 24.5791,
       "52w_high": 762.86,
       "52w_low": 555.6,
       "date": "2026-12-04"
@@ -38,15 +38,15 @@
     "Intel": {
       "ticker": "INTC",
       "name": "Intel Corporation",
-      "price": 59.62,
-      "change": -3.44,
-      "change_pct": -5.46,
-      "volume": 75112662,
+      "price": 58.51,
+      "change": -4.55,
+      "change_pct": -7.22,
+      "volume": 109880400,
       "high": 60.19,
       "low": 57.68,
-      "open": 59.81,
+      "open": 59.84,
       "prev_close": 63.06,
-      "market_cap": 316853714944,
+      "market_cap": 310980640768,
       "pe_ratio": "N/A",
       "52w_high": 142.35,
       "52w_low": 34.95,
@@ -55,16 +55,16 @@
     "微软": {
       "ticker": "MSFT",
       "name": "Microsoft Corporation",
-      "price": 449.73,
-      "change": -17.38,
-      "change_pct": -3.72,
-      "volume": 17172831,
+      "price": 450.0,
+      "change": -17.11,
+      "change_pct": -3.66,
+      "volume": 28161900,
       "high": 459.16,
-      "low": 447.42,
+      "low": 446.13,
       "open": 457.95,
       "prev_close": 467.11,
-      "market_cap": 3339819417600,
-      "pe_ratio": 23.472599,
+      "market_cap": 3341787594752,
+      "pe_ratio": 23.486431,
       "52w_high": 559.15,
       "52w_low": 349.2,
       "date": "2026-12-04"
@@ -72,31 +72,31 @@
     "Bitcoin": {
       "ticker": "BTC-USD",
       "name": "Bitcoin USD",
-      "price": 48690.87,
-      "change": -4070.02,
-      "change_pct": -7.71,
-      "volume": 80896131072,
-      "high": 53490.88,
-      "low": 48615.33,
-      "open": 52761.32,
+      "price": 44608.68,
+      "change": -8152.21,
+      "change_pct": -15.45,
+      "volume": 106220052480,
+      "high": 45419.41,
+      "low": 43277.99,
+      "open": 45419.41,
       "prev_close": 52760.89,
-      "market_cap": 978136793088,
+      "market_cap": 897926692864,
       "pe_ratio": "N/A",
       "52w_high": 97860.6,
-      "52w_low": 48615.33,
-      "date": "2026-12-04"
+      "52w_low": 43277.99,
+      "date": "2026-12-05"
     }
   },
   "indices": {
     "标普500": {
       "ticker": "^GSPC",
       "name": "S&P 500",
-      "price": 7297.19,
-      "change": -108.79,
+      "price": 7297.07,
+      "change": -108.91,
       "change_pct": -1.47,
-      "volume": 1921670000,
+      "volume": 4973020000,
       "high": 7372.14,
-      "low": 7287.5,
+      "low": 7269.2,
       "open": 7351.69,
       "prev_close": 7405.98,
       "market_cap": "N/A",
@@ -108,12 +108,12 @@
     "纳斯达克": {
       "ticker": "^IXIC",
       "name": "NASDAQ Composite",
-      "price": 24167.23,
-      "change": -605.79,
-      "change_pct": -2.45,
-      "volume": 5558959000,
+      "price": 24186.78,
+      "change": -586.24,
+      "change_pct": -2.37,
+      "volume": 8907170000,
       "high": 24531.22,
-      "low": 24116.41,
+      "low": 24063.13,
       "open": 24379.66,
       "prev_close": 24773.02,
       "market_cap": "N/A",
@@ -125,19 +125,19 @@
     "恒生指数": {
       "ticker": "^HSI",
       "name": "HANG SENG INDEX",
-      "price": 22536.62,
-      "change": -126.73,
-      "change_pct": -0.56,
-      "volume": 2549000000,
-      "high": 22711.45,
-      "low": 22432.69,
-      "open": 22692.47,
-      "prev_close": 22663.35,
+      "price": 22272.52,
+      "change": -264.1,
+      "change_pct": -1.17,
+      "volume": 3399600000,
+      "high": 22590.36,
+      "low": 22223.08,
+      "open": 22461.09,
+      "prev_close": 22536.62,
       "market_cap": "N/A",
       "pe_ratio": "N/A",
       "52w_high": 28056.1,
       "52w_low": 21915.88,
-      "date": "2026-12-03"
+      "date": "2026-12-04"
     },
     "沪深300": {
       "ticker": "000300.SS",
@@ -153,18 +153,18 @@
       "market_cap": "N/A",
       "pe_ratio": "N/A",
       "52w_high": 4085.9685,
-      "52w_low": 3992.6875,
+      "52w_low": 3458.44,
       "date": "2026-12-04"
     },
     "道琼斯": {
       "ticker": "^DJI",
       "name": "Dow Jones Industrial Average",
-      "price": 50827.59,
-      "change": -329.28,
-      "change_pct": -0.64,
-      "volume": 434104603,
+      "price": 50760.79,
+      "change": -396.08,
+      "change_pct": -0.77,
+      "volume": 639690000,
       "high": 51372.54,
-      "low": 50820.33,
+      "low": 50641.45,
       "open": 51143.43,
       "prev_close": 51156.87,
       "market_cap": "N/A",
@@ -178,71 +178,71 @@
     "xiaomi": [],
     "macro": [
       {
+        "title": "Huang transcript shows Nvidia CEO unaware of key company details, unsure why Megaspeed was blacklisted",
+        "source": "CNBC Top",
+        "published": "2026-12-05 03:02",
+        "link": "https://www.cnbc.com/2026/12/04/jensen-huang-testimony-transcript-live-updates.html"
+      },
+      {
         "title": "Bitcoin faces a race against time to prepare for quantum threat",
         "source": "CNBC Top",
-        "published": "2026-12-04 18:42",
+        "published": "2026-12-04 21:28",
         "link": "https://www.cnbc.com/2026/12/04/bitcoin-faces-a-race-against-time-to-prepare-for-quantum-threat.html"
       },
       {
-        "title": "S&P 500 falls 1%, Nasdaq slides 2% as investors move out of Nvidia and other AI stocks: Live updates",
+        "title": "Jensen Huang to testify at closed-door House Intelligence hearing Dec. 10, committee says",
         "source": "CNBC Top",
-        "published": "2026-12-04 19:42",
+        "published": "2026-12-04 22:49",
+        "link": "https://www.cnbc.com/2026/12/04/jensen-huang-nvidia-testimony-congress-intelligence.html"
+      },
+      {
+        "title": "Dow drops nearly 400 points, Nasdaq loses 2% as Nvidia leads tech sell-off",
+        "source": "CNBC Top",
+        "published": "2026-12-04 21:25",
         "link": "https://www.cnbc.com/2026/12/03/stock-market-today-live-updates.html"
+      },
+      {
+        "title": "OpenAI tells employees it must ‘lean into the pressures’ of being public company",
+        "source": "CNBC Top",
+        "published": "2026-12-04 20:51",
+        "link": "https://www.cnbc.com/2026/12/04/openai-tells-employees-it-must-lean-into-the-pressures-of-being-public-company.html"
+      },
+      {
+        "title": "Next week's Fed meeting, inflation data could be the year's last major catalysts. Here's what's ahead",
+        "source": "CNBC Top",
+        "published": "2026-12-04 21:09",
+        "link": "https://www.cnbc.com/2026/12/04/stock-market-next-week-outlook-for-dec-7-11-2026.html"
       },
       {
         "title": "John Bolton, former Trump advisor, sentenced to six months in prison for retaining defense info",
         "source": "CNBC Top",
-        "published": "2026-12-04 19:59",
+        "published": "2026-12-04 20:44",
         "link": "https://www.cnbc.com/2026/12/04/john-bolton-sentencing-trump-defense-information.html"
       },
       {
-        "title": "Jobs market hits the brakes with 'shocking' 6,000 drop in November, clouding the picture for the Fed",
+        "title": "How cryptography guards what matters most: Visualization",
         "source": "CNBC Top",
-        "published": "2026-12-04 15:52",
-        "link": "https://www.cnbc.com/2026/12/04/jobs-report-november-2026-.html"
+        "published": "2026-12-04 17:38",
+        "link": "https://www.cnbc.com/2026/12/04/cryptography-explainer.html"
+      },
+      {
+        "title": "Bitcoin drops below $50,000 for the first time in 2 years on fears AI will crack its encryption",
+        "source": "CNBC Top",
+        "published": "2026-12-04 20:52",
+        "link": "https://www.cnbc.com/2026/12/04/bitcoin-price-today-quantum-fears.html"
       },
       {
         "title": "Jensen Huang had high-level security clearance until November: Rep. Meeks",
         "source": "CNBC Top",
         "published": "2026-12-04 19:08",
         "link": "https://www.cnbc.com/2026/12/04/jensen-huang-security-clearance-meeks-nvidia.html"
-      },
-      {
-        "title": "Odds that Jensen Huang departs Nvidia again rise after congressional testimony",
-        "source": "CNBC Top",
-        "published": "2026-12-04 18:58",
-        "link": "https://www.cnbc.com/2026/12/04/odds-jensen-huang-departs-nvidia-again-rise-after-testimony.html"
-      },
-      {
-        "title": "Trump says he ‘saw nothing criminal’ in Huang’s testimony, wants Congress to wrap hearings",
-        "source": "CNBC Top",
-        "published": "2026-12-04 16:50",
-        "link": "https://www.cnbc.com/2026/12/04/trump-jensen-huang-nvidia-china.html"
-      },
-      {
-        "title": "Junk bond yields top 18% as CCC stress grows. What it means for fund investors",
-        "source": "CNBC Top",
-        "published": "2026-12-04 18:25",
-        "link": "https://www.cnbc.com/2026/12/04/junk-bond-ccc-yields-bond-funds.html"
-      },
-      {
-        "title": "Nvidia, Micron and Broadcom are driving S&P 500 profits. What could go wrong?",
-        "source": "CNBC Tech",
-        "published": "2026-12-04 18:08",
-        "link": "https://www.cnbc.com/2026/12/04/nvidia-broadcom-micron-profit-growth.html"
-      },
-      {
-        "title": "How cryptography guards what matters most: Visualization",
-        "source": "CNBC Tech",
-        "published": "2026-12-04 17:38",
-        "link": "https://www.cnbc.com/2026/12/04/cryptography-explainer.html"
       }
     ],
     "qqq_intel": [
       {
-        "title": "Tim Cook, Lisa Su join Trump for TSMC groundbreaking at next phase of Arizona chip campus",
+        "title": "TSMC adds $100 billion to Arizona chipmaking buildout ahead of Trump speech",
         "source": "CNBC Top",
-        "published": "2026-12-04 19:08",
+        "published": "2026-12-04 22:03",
         "link": "https://www.cnbc.com/2026/12/04/tsmc-arizona-groundbreaking-trump-su.html"
       },
       {
@@ -252,7 +252,14 @@
         "link": "https://www.cnbc.com/2026/12/04/kevin-cramer-jensen-huang-china-chip-risks.html"
       }
     ],
-    "tech": [],
+    "tech": [
+      {
+        "title": "Investing after Buffett",
+        "source": "FT Markets",
+        "published": "2026-12-05 05:00",
+        "link": "https://www.ft.com/content/ad1a95ab-2baa-4c04-a9f8-f6fb2bd063ac"
+      }
+    ],
     "market": [
       {
         "title": "Deadline extended: Nominate a leader for the 2027 CNBC Changemakers list of women transforming business",
@@ -261,10 +268,10 @@
         "link": "https://www.cnbc.com/2026/09/29/2027-cnbc-changemakers-nominate-leader-women-transforming-business.html"
       },
       {
-        "title": "French government bonds rally on Lisnard polling surge",
+        "title": "Global pension plans shift away from US assets",
         "source": "FT Markets",
-        "published": "2026-12-03 17:48",
-        "link": "https://www.ft.com/content/049e215d-8e78-48dd-80e4-b99c46525a50?syn-25a6b1a6=1"
+        "published": "2026-12-05 05:01",
+        "link": "https://www.ft.com/content/82d522b8-979d-40cb-b563-714e69a2e72a?syn-25a6b1a6=1"
       },
       {
         "title": "Chinese Investors With Few Options Turn to Dividends",
@@ -283,17 +290,17 @@
   "sentiment": {
     "qqq_intel": {
       "overall_sentiment": "unknown",
-      "raw_analysis": "AI Analysis Error: Error code: 401 - Authentication Fails, Your api key: ****d5d9 is invalid (request_id: f42fc5c4-365f-4fed-bc95-782419a525d7)"
+      "raw_analysis": "AI Analysis Error: Error code: 401 - Authentication Fails, Your api key: ****d5d9 is invalid (request_id: 9d59a8e9-f8ea-427b-aa55-b82888eee53b)"
     },
     "macro": {
       "overall_sentiment": "unknown",
-      "raw_analysis": "AI Analysis Error: Error code: 401 - Authentication Fails, Your api key: ****d5d9 is invalid (request_id: 51432d9a-f7f4-48d7-81c7-019c2153230f)"
+      "raw_analysis": "AI Analysis Error: Error code: 401 - Authentication Fails, Your api key: ****d5d9 is invalid (request_id: 9185d51a-a6e4-4946-8912-3e0fbba7c880)"
     }
   },
   "keywords": {
-    "raw": "AI Analysis Error: Error code: 401 - Authentication Fails, Your api key: ****d5d9 is invalid (request_id: b9a99d46-d2a6-4ffb-b708-462c450c5101)"
+    "raw": "AI Analysis Error: Error code: 401 - Authentication Fails, Your api key: ****d5d9 is invalid (request_id: 032f8dc7-8314-4af8-8e29-383de87771da)"
   },
-  "briefing": "AI Analysis Error: Error code: 401 - Authentication Fails, Your api key: ****d5d9 is invalid (request_id: 1370414d-ffdd-4997-a455-a86d093178ee)",
+  "briefing": "AI Analysis Error: Error code: 401 - Authentication Fails, Your api key: ****d5d9 is invalid (request_id: cb0d4bb1-b01a-451e-880f-eba4574866b3)",
   "mood": {
     "mood": "panicking",
     "emoji": "🔥😱",

@@ -1,5 +1,5 @@
 {
-  "timestamp": "2026-12-04T20:00:36.022440",
+  "timestamp": "2026-12-05T06:36:55.581029",
   "target": "1810.HK",
   "dim1_fundamentals": {
     "data": {
@@ -9,9 +9,9 @@
       "industry": "Consumer Electronics",
       "market_cap": 617822879744,
       "enterprise_value": 551835205632,
-      "pe_ratio": 17.661764,
-      "forward_pe": 16.851604,
-      "peg_ratio": 36.65,
+      "pe_ratio": 17.925373,
+      "forward_pe": 16.921349,
+      "peg_ratio": 35.94,
       "pb_ratio": 1.9249388,
       "ps_ratio": 1.42942,
       "ev_ebitda": 24.71,
@@ -29,119 +29,119 @@
       "beta": 0.655,
       "52w_high": 43.64,
       "52w_low": 21.3,
-      "50d_avg": 26.9096,
-      "200d_avg": 28.5802,
-      "analyst_target": 33.490517,
+      "50d_avg": 26.8664,
+      "200d_avg": 28.5178,
+      "analyst_target": 33.484818,
       "recommendation": "buy"
     },
-    "analysis": "AI Analysis Error: Error code: 401 - Authentication Fails, Your api key: ****d5d9 is invalid (request_id: 8f6ab42b-000e-402d-98be-0551ca447ec1)"
+    "analysis": "AI Analysis Error: Error code: 401 - Authentication Fails, Your api key: ****d5d9 is invalid (request_id: d8999f0c-b2f7-4432-b3a6-f987f616979c)"
   },
   "dim2_technicals": {
     "data": {
-      "price": NaN,
-      "ma5": NaN,
-      "ma20": NaN,
-      "ma60": NaN,
-      "ma120": NaN,
-      "rsi_14": NaN,
-      "macd": -0.621,
-      "ret_1w": NaN,
-      "ret_1m": NaN,
-      "ret_3m": NaN,
-      "ret_6m": NaN,
+      "price": 24.02,
+      "ma5": 25.15,
+      "ma20": 27.75,
+      "ma60": 26.82,
+      "ma120": 26.6,
+      "rsi_14": 21.6,
+      "macd": -0.781,
+      "ret_1w": -10.1,
+      "ret_1m": -23.26,
+      "ret_3m": -14.4,
+      "ret_6m": -14.34,
       "high_52w": 42.96,
       "low_52w": 21.42,
-      "pct_from_52w_high": NaN,
-      "pct_from_52w_low": NaN,
+      "pct_from_52w_high": -44.09,
+      "pct_from_52w_low": 12.14,
       "volume_ratio": 1.61,
       "above_ma20": false,
       "above_ma60": false,
       "trend": "MIXED"
     },
-    "analysis": "AI Analysis Error: Error code: 401 - Authentication Fails, Your api key: ****d5d9 is invalid (request_id: c8f92e0d-d004-41e6-bd0b-fe0e8f5715bc)"
+    "analysis": "AI Analysis Error: Error code: 401 - Authentication Fails, Your api key: ****d5d9 is invalid (request_id: 2282938f-2de8-411b-b079-a9d49177a127)"
   },
   "dim3_sentiment": {
     "article_count": 0,
     "headlines": [],
-    "analysis": "AI Analysis Error: Error code: 401 - Authentication Fails, Your api key: ****d5d9 is invalid (request_id: 4a7803dc-768d-49a2-835c-0218d8cd7fb7)"
+    "analysis": "AI Analysis Error: Error code: 401 - Authentication Fails, Your api key: ****d5d9 is invalid (request_id: 52423f99-cd59-4cd8-8f9b-fa22b0f28acb)"
   },
   "dim4_competitive": {
-    "analysis": "AI Analysis Error: Error code: 401 - Authentication Fails, Your api key: ****d5d9 is invalid (request_id: 89695a21-40b3-4f84-863f-8a3a58e5fdbe)"
+    "analysis": "AI Analysis Error: Error code: 401 - Authentication Fails, Your api key: ****d5d9 is invalid (request_id: b8494499-9387-429e-a91a-5b72b2c51438)"
   },
   "dim5_macro": {
     "indices": {
       "HSI": {
-        "price": 22536.62,
-        "change_pct": -0.56
+        "price": 22272.52,
+        "change_pct": -1.17
       },
       "SPX": {
-        "price": 7297.83,
-        "change_pct": -1.46
+        "price": 7297.07,
+        "change_pct": -1.47
       },
       "USD/CNH": {
-        "price": 6.67,
+        "price": 6.66,
         "change_pct": 0.0
       },
       "US10Y": {
-        "price": 5.03,
-        "change_pct": -0.95
+        "price": 5.02,
+        "change_pct": -1.06
       }
     },
-    "analysis": "AI Analysis Error: Error code: 401 - Authentication Fails, Your api key: ****d5d9 is invalid (request_id: a0e80bcf-6a94-4228-af48-05ae3bb5cf1c)"
+    "analysis": "AI Analysis Error: Error code: 401 - Authentication Fails, Your api key: ****d5d9 is invalid (request_id: 46a817ef-9fed-4a9b-8aee-54c7bc90779e)"
   },
-  "final_verdict": "AI Analysis Error: Error code: 401 - Authentication Fails, Your api key: ****d5d9 is invalid (request_id: ccebae3b-ce33-4650-88a8-4e84d4372e38)",
+  "final_verdict": "AI Analysis Error: Error code: 401 - Authentication Fails, Your api key: ****d5d9 is invalid (request_id: 2ba4d568-e46f-4352-9dae-fcf176e79ad2)",
   "pair_direction": "short",
   "top_candidates": [
     {
       "name": "明源云",
       "ticker": "0909.HK",
-      "score": 50.0
+      "score": 65.0
     },
     {
       "name": "卓胜微",
       "ticker": "300782.SZ",
-      "score": 43.0
-    },
-    {
-      "name": "汇顶科技",
-      "ticker": "603160.SS",
-      "score": 43.0
+      "score": 58.0
     },
     {
       "name": "蔚来-HK",
       "ticker": "9866.HK",
-      "score": 40.0
-    },
-    {
-      "name": "科大讯飞",
-      "ticker": "002230.SZ",
-      "score": 40.0
+      "score": 55.0
     },
     {
       "name": "中兴通讯-A",
       "ticker": "000063.SZ",
-      "score": 40.0
-    },
-    {
-      "name": "金蝶国际",
-      "ticker": "0268.HK",
-      "score": 38.0
+      "score": 55.0
     },
     {
       "name": "零跑汽车",
       "ticker": "9863.HK",
-      "score": 38.0
+      "score": 53.0
     },
     {
-      "name": "歌尔股份",
-      "ticker": "002241.SZ",
-      "score": 35.0
+      "name": "闻泰科技",
+      "ticker": "600745.SS",
+      "score": 48.0
     },
     {
-      "name": "TCL科技",
-      "ticker": "000100.SZ",
-      "score": 35.0
+      "name": "美团",
+      "ticker": "3690.HK",
+      "score": 45.0
+    },
+    {
+      "name": "联想集团",
+      "ticker": "0992.HK",
+      "score": 45.0
+    },
+    {
+      "name": "中芯国际-HK",
+      "ticker": "0981.HK",
+      "score": 45.0
+    },
+    {
+      "name": "小鹏汽车-HK",
+      "ticker": "9868.HK",
+      "score": 45.0
     }
   ],
-  "pair_recommendation": "AI Analysis Error: Error code: 401 - Authentication Fails, Your api key: ****d5d9 is invalid (request_id: cf916649-7ad7-46b3-9cf7-684a1367f4e5)"
+  "pair_recommendation": "AI Analysis Error: Error code: 401 - Authentication Fails, Your api key: ****d5d9 is invalid (request_id: 61dfa1a6-c95f-4c6f-acf1-9a6e7fa0d4ed)"
 }
